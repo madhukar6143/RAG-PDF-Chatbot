@@ -18,7 +18,7 @@ This repository demonstrates a Retrieval-Augmented Generation (RAG) pipeline usi
 ### Steps
 1. Clone the repository:
     ```bash
-    git clone https://github.com/JordiCorbilla/RAG-PDF-Chatbot.git
+   https://github.com/madhukar6143/RAG-PDF-Chatbot.git
     cd RAG-PDF-Chatbot
     ```
 
